@@ -9,6 +9,7 @@ just some html based tools.
 
 ### misc
   - **[packagemanager-json-convert](https://vibhmitra.github.io/tools/misc/packagemanager-json-converter/)**
+  - **text tools [PLANNED]**
 
 ### for xyz
 
