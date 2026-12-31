@@ -5,7 +5,7 @@ just some html based tools.
 - **[clockcards](https://vibhmitra.github.io/tools/time/)** - for time.
 
 ### for whatsapp
-  - **[sharelink-organizer](https://vibhmitra.github.io/tools/whatsapp/sharelink/)** - extracts links that I shared using my app.
+  - **[sharelink-organizer](https://vibhmitra.github.io/tools/whatsapp/sharelink/)** - extracts links that I shared using my bs app.
 
 ### misc
   - **[packagemanager-json-convert](https://vibhmitra.github.io/tools/misc/packagemanager-json-converter/)**
