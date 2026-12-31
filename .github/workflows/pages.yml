@@ -29,6 +29,11 @@ jobs:
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      
+      - name: Convert README to index.html
+        run: |
+          sudo apt-get update && sudo apt-get install -y pandoc
+          pandoc README.md -s -o index.html --metadata title="⚙️"
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
